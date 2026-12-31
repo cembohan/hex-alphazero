@@ -1,0 +1,303 @@
+{
+ "board": "7x7, no swap; RED joins top and bottom, BLUE joins left and right",
+ "meaning": "RED has placed one stone at (row, col), counted from 0; BLUE is to move; winner is with perfect play",
+ "solver": "MoHex dfpn-solve-state, same answers from dfs-solve-state",
+ "compared_with": "Hayward et al. 2003, Solving 7x7 Hex, Figure 10: 49 of 49 equal",
+ "red_wins": 27,
+ "results": [
+  {
+   "row": 0,
+   "col": 0,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.558
+  },
+  {
+   "row": 0,
+   "col": 1,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.589
+  },
+  {
+   "row": 0,
+   "col": 2,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.613
+  },
+  {
+   "row": 0,
+   "col": 3,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.253
+  },
+  {
+   "row": 0,
+   "col": 4,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.364
+  },
+  {
+   "row": 0,
+   "col": 5,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.348
+  },
+  {
+   "row": 0,
+   "col": 6,
+   "winner": "RED",
+   "dfpn_seconds": 8.401
+  },
+  {
+   "row": 1,
+   "col": 0,
+   "winner": "BLUE",
+   "dfpn_seconds": 5.327
+  },
+  {
+   "row": 1,
+   "col": 1,
+   "winner": "BLUE",
+   "dfpn_seconds": 5.365
+  },
+  {
+   "row": 1,
+   "col": 2,
+   "winner": "RED",
+   "dfpn_seconds": 1.521
+  },
+  {
+   "row": 1,
+   "col": 3,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.337
+  },
+  {
+   "row": 1,
+   "col": 4,
+   "winner": "RED",
+   "dfpn_seconds": 2.845
+  },
+  {
+   "row": 1,
+   "col": 5,
+   "winner": "RED",
+   "dfpn_seconds": 0.226
+  },
+  {
+   "row": 1,
+   "col": 6,
+   "winner": "RED",
+   "dfpn_seconds": 16.117
+  },
+  {
+   "row": 2,
+   "col": 0,
+   "winner": "BLUE",
+   "dfpn_seconds": 5.445
+  },
+  {
+   "row": 2,
+   "col": 1,
+   "winner": "RED",
+   "dfpn_seconds": 0.634
+  },
+  {
+   "row": 2,
+   "col": 2,
+   "winner": "RED",
+   "dfpn_seconds": 0.748
+  },
+  {
+   "row": 2,
+   "col": 3,
+   "winner": "RED",
+   "dfpn_seconds": 1.553
+  },
+  {
+   "row": 2,
+   "col": 4,
+   "winner": "RED",
+   "dfpn_seconds": 0.21
+  },
+  {
+   "row": 2,
+   "col": 5,
+   "winner": "RED",
+   "dfpn_seconds": 3.522
+  },
+  {
+   "row": 2,
+   "col": 6,
+   "winner": "BLUE",
+   "dfpn_seconds": 2.81
+  },
+  {
+   "row": 3,
+   "col": 0,
+   "winner": "RED",
+   "dfpn_seconds": 20.46
+  },
+  {
+   "row": 3,
+   "col": 1,
+   "winner": "RED",
+   "dfpn_seconds": 4.315
+  },
+  {
+   "row": 3,
+   "col": 2,
+   "winner": "RED",
+   "dfpn_seconds": 0.209
+  },
+  {
+   "row": 3,
+   "col": 3,
+   "winner": "RED",
+   "dfpn_seconds": 0.19
+  },
+  {
+   "row": 3,
+   "col": 4,
+   "winner": "RED",
+   "dfpn_seconds": 0.178
+  },
+  {
+   "row": 3,
+   "col": 5,
+   "winner": "RED",
+   "dfpn_seconds": 5.718
+  },
+  {
+   "row": 3,
+   "col": 6,
+   "winner": "RED",
+   "dfpn_seconds": 18.67
+  },
+  {
+   "row": 4,
+   "col": 0,
+   "winner": "BLUE",
+   "dfpn_seconds": 2.233
+  },
+  {
+   "row": 4,
+   "col": 1,
+   "winner": "RED",
+   "dfpn_seconds": 2.421
+  },
+  {
+   "row": 4,
+   "col": 2,
+   "winner": "RED",
+   "dfpn_seconds": 0.262
+  },
+  {
+   "row": 4,
+   "col": 3,
+   "winner": "RED",
+   "dfpn_seconds": 1.645
+  },
+  {
+   "row": 4,
+   "col": 4,
+   "winner": "RED",
+   "dfpn_seconds": 0.672
+  },
+  {
+   "row": 4,
+   "col": 5,
+   "winner": "RED",
+   "dfpn_seconds": 0.493
+  },
+  {
+   "row": 4,
+   "col": 6,
+   "winner": "BLUE",
+   "dfpn_seconds": 4.748
+  },
+  {
+   "row": 5,
+   "col": 0,
+   "winner": "RED",
+   "dfpn_seconds": 15.326
+  },
+  {
+   "row": 5,
+   "col": 1,
+   "winner": "RED",
+   "dfpn_seconds": 0.161
+  },
+  {
+   "row": 5,
+   "col": 2,
+   "winner": "RED",
+   "dfpn_seconds": 2.417
+  },
+  {
+   "row": 5,
+   "col": 3,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.52
+  },
+  {
+   "row": 5,
+   "col": 4,
+   "winner": "RED",
+   "dfpn_seconds": 1.84
+  },
+  {
+   "row": 5,
+   "col": 5,
+   "winner": "BLUE",
+   "dfpn_seconds": 4.995
+  },
+  {
+   "row": 5,
+   "col": 6,
+   "winner": "BLUE",
+   "dfpn_seconds": 3.841
+  },
+  {
+   "row": 6,
+   "col": 0,
+   "winner": "RED",
+   "dfpn_seconds": 5.116
+  },
+  {
+   "row": 6,
+   "col": 1,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.221
+  },
+  {
+   "row": 6,
+   "col": 2,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.288
+  },
+  {
+   "row": 6,
+   "col": 3,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.244
+  },
+  {
+   "row": 6,
+   "col": 4,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.391
+  },
+  {
+   "row": 6,
+   "col": 5,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.455
+  },
+  {
+   "row": 6,
+   "col": 6,
+   "winner": "BLUE",
+   "dfpn_seconds": 0.368
+  }
+ ]
+}

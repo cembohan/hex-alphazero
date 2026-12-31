@@ -1,0 +1,7 @@
+[package]
+name = "hex-core"
+version = "0.1.0"
+edition = "2021"
+description = "Hex rules. No Python, files or threads."
+
+[dependencies]

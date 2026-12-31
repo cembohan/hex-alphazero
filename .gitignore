@@ -1,0 +1,15 @@
+# tools and environments
+.rust/
+.venv/
+.pip-cache/
+target/
+__pycache__/
+.pytest_cache/
+*.pyd
+# training output
+/checkpoints/
+/data/
+/runs/
+/matches/
+# separate copies for agents working side by side
+/.worktrees/

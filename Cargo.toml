@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = ["crates/hex-core", "crates/hex-py"]
+default-members = ["crates/hex-core"]
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
